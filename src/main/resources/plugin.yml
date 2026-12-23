@@ -1,0 +1,4 @@
+name: RyzeCombat
+version: '1.0'
+main: de.ryze.RyzeCombat
+api-version: '1.21'
